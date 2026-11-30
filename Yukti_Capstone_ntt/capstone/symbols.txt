@@ -1,0 +1,10 @@
+// labels
+LOOP 0
+WHITE 4
+BLACK 8
+PAINT 10
+FILL 18
+// variables
+color 16
+address 17
+count 18
